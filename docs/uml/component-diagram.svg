@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="872" viewBox="0 0 1200 872" role="img" aria-labelledby="title"><title id="title">Komponentový diagram - Koblishek</title><rect width="1200" height="872" fill="#fff"/><defs><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8" stroke="#334155" fill="none" stroke-width="1.4"/></marker><marker id="block" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#334155"/></marker></defs><g font-family="Arial, sans-serif" fill="#172033">
+<rect x="40" y="250" width="760" height="410" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+<text x="54" y="268.69" text-anchor="start" font-size="11" fill="#64748b">«component»</text>
+<text x="54" y="286.32" text-anchor="start" font-size="15" font-weight="bold">Backend API</text>
+<text x="54" y="301.19" text-anchor="start" font-size="11" fill="#64748b">Node.js · REST /api/v1 · JSON · SR03, NFR05, NFR08, NFR09</text>
+<text x="40" y="42.93" text-anchor="start" font-size="20" font-weight="bold">Komponentový diagram – cílová architektura Koblishek</text>
+<rect x="60" y="60" width="400" height="120" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="260" y="94.44" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="260" y="111.1" text-anchor="middle" font-size="14" font-weight="bold">Webová aplikace</text>
+<text x="260" y="125.69" text-anchor="middle" font-size="11" fill="#64748b">HTML, CSS, JavaScript (v prohlížeči)</text>
+<text x="260" y="139.44" text-anchor="middle" font-size="11" fill="#64748b">třídy Catalog, Cart, CartItem, Order</text>
+<text x="260" y="153.19" text-anchor="middle" font-size="11" fill="#64748b">FR01–FR08, FR10–FR12 · SR01, NFR01–NFR04, NFR06</text>
+<rect x="960" y="75" width="220" height="90" fill="#f8fafc" stroke="#334155" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="1070" y="101.31" text-anchor="middle" font-size="11" fill="#64748b">«externí systém»</text>
+<text x="1070" y="117.98" text-anchor="middle" font-size="14" font-weight="bold">Adresní služba</text>
+<text x="1070" y="132.56" text-anchor="middle" font-size="11" fill="#64748b">REST API pro návrhy adres</text>
+<text x="1070" y="146.31" text-anchor="middle" font-size="11" fill="#64748b">FR12 (Could)</text>
+<rect x="60" y="312" width="720" height="52" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="420" y="326.19" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="420" y="342.85" text-anchor="middle" font-size="14" font-weight="bold">API vrstva</text>
+<text x="420" y="357.44" text-anchor="middle" font-size="11" fill="#64748b">routing · validace vstupů · kontrola oprávnění</text>
+<rect x="60" y="420" width="130" height="82" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="125" y="449.19" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="125" y="465.85" text-anchor="middle" font-size="14" font-weight="bold">Autentizace</text>
+<text x="125" y="480.44" text-anchor="middle" font-size="11" fill="#64748b">FR10, FR11 · NFR08</text>
+<rect x="248" y="420" width="146" height="82" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="321" y="449.19" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="321" y="465.85" text-anchor="middle" font-size="14" font-weight="bold">Katalog</text>
+<text x="321" y="480.44" text-anchor="middle" font-size="11" fill="#64748b">FR01–FR03, FR07, FR10</text>
+<rect x="452" y="420" width="130" height="82" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="517" y="442.31" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="517" y="458.98" text-anchor="middle" font-size="14" font-weight="bold">Objednávky</text>
+<text x="517" y="473.56" text-anchor="middle" font-size="11" fill="#64748b">FR07, FR08, FR11</text>
+<text x="517" y="487.31" text-anchor="middle" font-size="11" fill="#64748b">časovač (30 min)</text>
+<rect x="648" y="420" width="130" height="82" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="713" y="449.19" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="713" y="465.85" text-anchor="middle" font-size="14" font-weight="bold">Platby</text>
+<text x="713" y="480.44" text-anchor="middle" font-size="11" fill="#64748b">FR08 · NFR08</text>
+<rect x="500" y="560" width="130" height="80" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="565" y="581.31" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="565" y="597.98" text-anchor="middle" font-size="14" font-weight="bold">Notifikace</text>
+<text x="565" y="612.56" text-anchor="middle" font-size="11" fill="#64748b">FR09</text>
+<text x="565" y="626.31" text-anchor="middle" font-size="11" fill="#64748b">opakování odeslání</text>
+<rect x="40" y="715" width="470" height="76" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="275" y="734.31" text-anchor="middle" font-size="11" fill="#64748b">«component»</text>
+<text x="275" y="750.98" text-anchor="middle" font-size="14" font-weight="bold">Databáze</text>
+<text x="275" y="765.56" text-anchor="middle" font-size="11" fill="#64748b">PostgreSQL · donuts, options, orders, order_items, payments, admins</text>
+<text x="275" y="779.31" text-anchor="middle" font-size="11" fill="#64748b">FR07 · SR04, NFR09</text>
+<rect x="960" y="300" width="220" height="220" fill="#f8fafc" stroke="#334155" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="1070" y="391.31" text-anchor="middle" font-size="11" fill="#64748b">«externí systém»</text>
+<text x="1070" y="407.98" text-anchor="middle" font-size="14" font-weight="bold">Platební brána</text>
+<text x="1070" y="422.56" text-anchor="middle" font-size="11" fill="#64748b">platby kartou, hostovaná platební stránka</text>
+<text x="1070" y="436.31" text-anchor="middle" font-size="11" fill="#64748b">FR08</text>
+<rect x="960" y="560" width="220" height="100" fill="#f8fafc" stroke="#334155" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="1070" y="591.31" text-anchor="middle" font-size="11" fill="#64748b">«externí systém»</text>
+<text x="1070" y="607.98" text-anchor="middle" font-size="14" font-weight="bold">E-mailová služba</text>
+<text x="1070" y="622.56" text-anchor="middle" font-size="11" fill="#64748b">SMTP server / transakční e-maily</text>
+<text x="1070" y="636.31" text-anchor="middle" font-size="11" fill="#64748b">FR09</text>
+<ellipse cx="260" cy="238" rx="7" ry="7" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<ellipse cx="815" cy="336" rx="7" ry="7" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<ellipse cx="952" cy="461" rx="7" ry="7" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<ellipse cx="952" cy="596" rx="7" ry="7" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<ellipse cx="952" cy="120" rx="7" ry="7" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<rect x="30" y="808" width="1140" height="62" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="41" y="828.16" text-anchor="start" font-size="12">Čárkovaná šipka = závislost (komponenta používá rozhraní), šedé čárkované rámečky = externí systémy.</text>
+<text x="41" y="843.16" text-anchor="start" font-size="12">Kroužek = vnější rozhraní (REST, webhook, Platby API, SMTP, Adresní API); vnitřní rozhraní modulů (IAutentizace, IKatalog, …) jsou popsána štítky u šipek.</text>
+<text x="41" y="858.16" text-anchor="start" font-size="12">Pod názvem komponenty jsou požadavky, které realizuje (FR = funkční, SR/NFR = systémové a nefunkční).</text>
+<polyline points="260,250 260,245" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="800,336 808,336" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="960,461 959,461" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="960,596 959,596" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="960,120 959,120" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="260,180 260,231" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="460,120 945,120" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="960,336 822,336" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="778,461 945,461" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="630,600 945,596" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="125,364 125,420" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="321,364 321,420" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="517,364 517,420" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="713,364 713,420" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="452,461 394,461" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="582,461 648,461" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="552,502 552,560" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="125,502 125,715" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="321,502 321,715" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="470,502 470,715" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="272" y="214.16" text-anchor="start" font-size="12">REST /api/v1 (JSON, HTTPS)</text>
+<text x="700" y="112.16" text-anchor="middle" font-size="12">Adresní API (REST, JSON, HTTPS)</text>
+<text x="884" y="326.16" text-anchor="middle" font-size="12">Webhook (JSON, HMAC)</text>
+<text x="865" y="437.66" text-anchor="middle" font-size="12">Platby API</text>
+<text x="865" y="452.66" text-anchor="middle" font-size="12">(REST, JSON, HTTPS)</text>
+<text x="790" y="586.16" text-anchor="middle" font-size="12">SMTP (TLS)</text>
+<text x="133" y="395.16" text-anchor="start" font-size="12">IAutentizace</text>
+<text x="329" y="395.16" text-anchor="start" font-size="12">IKatalog</text>
+<text x="525" y="395.16" text-anchor="start" font-size="12">IObjednavky</text>
+<text x="721" y="395.16" text-anchor="start" font-size="12">IPlatby</text>
+<text x="423" y="446.16" text-anchor="middle" font-size="12">IKatalog</text>
+<text x="615" y="446.16" text-anchor="middle" font-size="12">IPlatby</text>
+<text x="560" y="534.16" text-anchor="start" font-size="12">INotifikace</text>
+<text x="135" y="694.16" text-anchor="start" font-size="12">SQL (PostgreSQL, TLS)</text>
+</g></svg>

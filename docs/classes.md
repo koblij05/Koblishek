@@ -50,7 +50,7 @@ Metody:
 - removeItem(id: number): void
 - getItems(): CartItem[]
 - getTotal(): number
-- createOrder(customerName: string, deliveryAddress: string): Order
+- createOrder(customerName: string, customerEmail: string, deliveryAddress: string): Order
 
 ## Order
 
@@ -59,6 +59,7 @@ Vytvořená objednávka.
 Atributy:
 - id: number
 - customerName: string
+- customerEmail: string
 - deliveryAddress: string
 - items: CartItem[]
 - total: number
@@ -90,6 +91,6 @@ Metody:
 
 - Každá položka košíku představuje jednu koblihu.
 - Personalizace nemění cenu koblihy.
-- Objednávka vyžaduje neprázdný košík, jméno a doručovací adresu.
+- Objednávka vyžaduje neprázdný košík, jméno, platný e-mail a doručovací adresu.
 - Objednávka uchovává kopie položek a celkovou cenu.
 - Po úspěšném vytvoření objednávky se košík vyprázdní.

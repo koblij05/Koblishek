@@ -1,0 +1,82 @@
+name: Požadavek
+description: Nový požadavek do katalogu požadavků projektu Koblishek
+title: "XX00 – "
+labels: ["požadavek", "stav: návrh"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Požadavky se řídí [správou požadavků](https://github.com/koblij05/Koblishek/blob/main/docs/requirements.md#1-správa-požadavků) a jejich přehled je v [katalogu požadavků](https://github.com/koblij05/Koblishek/blob/main/docs/requirements.md#2-katalog-požadavků).
+        Po založení přidejte štítky `typ: …`, `MoSCoW: …` a `komponenta: …` podle zvolených hodnot (formulář štítky sám nenastaví).
+  - type: input
+    id: id
+    attributes:
+      label: ID
+      description: Prefix podle typu (BR, UR, FR, SR, NFR) a pořadové číslo, např. FR13. Stejné ID uveďte i na začátku názvu issue.
+      placeholder: FR13
+    validations:
+      required: true
+  - type: dropdown
+    id: typ
+    attributes:
+      label: Typ
+      options:
+        - Obchodní
+        - Uživatelský
+        - Funkční
+        - Systémový
+        - Nefunkční
+    validations:
+      required: true
+  - type: dropdown
+    id: priorita
+    attributes:
+      label: Priorita (MoSCoW)
+      description: Must = bez toho není první verze použitelná, Should = důležité s náhradním řešením, Could = pokud zbude čas, Won't = vědomě odloženo.
+      options:
+        - Must
+        - Should
+        - Could
+        - "Won't"
+    validations:
+      required: true
+  - type: dropdown
+    id: komponenta
+    attributes:
+      label: Komponenta
+      multiple: true
+      options:
+        - Webová aplikace
+        - Backend API
+        - Katalog
+        - Objednávky
+        - Platby
+        - Notifikace
+        - Autentizace
+        - Databáze
+        - Celý systém
+    validations:
+      required: true
+  - type: textarea
+    id: popis
+    attributes:
+      label: Popis
+      description: 'Uživatelský požadavek jako user story „Jako [role] chci [cíl], abych [přínos]“, funkční „Systém musí umožnit …“, systémový a nefunkční jako měřitelná věta.'
+    validations:
+      required: true
+  - type: textarea
+    id: kriteria
+    attributes:
+      label: Kritéria přijetí / způsob ověření
+      description: Seznam kritérií přijetí (u uživatelských požadavků) nebo způsob ověření s měřitelnou hodnotou (u funkčních, systémových a nefunkčních).
+    validations:
+      required: true
+  - type: textarea
+    id: vazby
+    attributes:
+      label: Vazby
+      description: Případy užití (UC), třídy a rozhraní a související požadavky.
+      placeholder: |
+        - Případy užití: UC03
+        - Třída / rozhraní: `CartItem.customize(filling, topping)`
+        - Související požadavky: UR02

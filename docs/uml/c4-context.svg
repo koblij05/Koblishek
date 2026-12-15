@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="780" viewBox="0 0 1190 780" role="img" aria-labelledby="title"><title id="title">C4 - Kontext systému Koblishek</title><rect width="1190" height="780" fill="#fff"/><defs><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8" stroke="#334155" fill="none" stroke-width="1.4"/></marker><marker id="block" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#334155"/></marker></defs><g font-family="Arial, sans-serif" fill="#172033">
+<text x="40" y="42.93" text-anchor="start" font-size="20" font-weight="bold">C4 – Úroveň 1: Kontext systému Koblishek</text>
+<rect x="30" y="290" width="210" height="120" rx="10" ry="10" fill="#08427B" stroke="#052e56" stroke-width="1.4"/>
+<text x="135" y="325.82" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Zákazník</text>
+<text x="135" y="340.69" text-anchor="middle" font-size="11" fill="#e2ecf7">[Osoba]</text>
+<text x="135" y="355.41" text-anchor="middle" font-size="12" fill="#ffffff">Prohlíží nabídku,</text>
+<text x="135" y="370.41" text-anchor="middle" font-size="12" fill="#ffffff">personalizuje a objednává</text>
+<text x="135" y="385.41" text-anchor="middle" font-size="12" fill="#ffffff">koblihy</text>
+<rect x="950" y="290" width="210" height="120" rx="10" ry="10" fill="#08427B" stroke="#052e56" stroke-width="1.4"/>
+<text x="1055" y="333.32" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Administrátor</text>
+<text x="1055" y="348.19" text-anchor="middle" font-size="11" fill="#e2ecf7">[Osoba – cukrárna]</text>
+<text x="1055" y="362.91" text-anchor="middle" font-size="12" fill="#ffffff">Spravuje nabídku</text>
+<text x="1055" y="377.91" text-anchor="middle" font-size="12" fill="#ffffff">a stavy objednávek</text>
+<rect x="400" y="250" width="380" height="200" rx="10" ry="10" fill="#1168BD" stroke="#0b4884" stroke-width="1.4"/>
+<text x="590" y="325.82" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Koblishek e-shop</text>
+<text x="590" y="340.69" text-anchor="middle" font-size="11" fill="#e2ecf7">[Softwarový systém]</text>
+<text x="590" y="355.41" text-anchor="middle" font-size="12" fill="#ffffff">Webový e-shop: nabídka a personalizace</text>
+<text x="590" y="370.41" text-anchor="middle" font-size="12" fill="#ffffff">koblih, košík, objednávka, online platba</text>
+<text x="590" y="385.41" text-anchor="middle" font-size="12" fill="#ffffff">a e-mailová potvrzení.</text>
+<rect x="330" y="70" width="300" height="100" rx="10" ry="10" fill="#8a8f98" stroke="#666b73" stroke-width="1.4"/>
+<text x="480" y="103.32" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Platební brána</text>
+<text x="480" y="118.19" text-anchor="middle" font-size="11" fill="#e2ecf7">[Externí systém]</text>
+<text x="480" y="132.91" text-anchor="middle" font-size="12" fill="#ffffff">Přijímá platby kartou</text>
+<text x="480" y="147.91" text-anchor="middle" font-size="12" fill="#ffffff">a oznamuje jejich výsledek</text>
+<rect x="850" y="70" width="270" height="100" rx="10" ry="10" fill="#8a8f98" stroke="#666b73" stroke-width="1.4"/>
+<text x="985" y="110.82" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">Adresní služba</text>
+<text x="985" y="125.69" text-anchor="middle" font-size="11" fill="#e2ecf7">[Externí systém, volitelný]</text>
+<text x="985" y="140.41" text-anchor="middle" font-size="12" fill="#ffffff">Našeptává doručovací adresy</text>
+<rect x="420" y="570" width="340" height="100" rx="10" ry="10" fill="#8a8f98" stroke="#666b73" stroke-width="1.4"/>
+<text x="590" y="603.32" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">E-mailová služba</text>
+<text x="590" y="618.19" text-anchor="middle" font-size="11" fill="#e2ecf7">[Externí systém]</text>
+<text x="590" y="632.91" text-anchor="middle" font-size="12" fill="#ffffff">Doručuje e-maily</text>
+<text x="590" y="647.91" text-anchor="middle" font-size="12" fill="#ffffff">zákazníkům a cukrárně</text>
+<rect x="30" y="706" width="1130" height="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="41" y="725.66" text-anchor="start" font-size="12">C4 úroveň 1 – Kontext: lidé a externí systémy kolem e-shopu. Šipka ukazuje směr toku dat, v hranatých závorkách je protokol a formát.</text>
+<text x="41" y="740.66" text-anchor="start" font-size="12">Podrobnější pohled na vnitřek systému je v diagramu kontejnerů (úroveň 2).</text>
+<polyline points="240,350 400,350" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="950,350 780,350" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="460,250 460,170" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="545,170 545,250" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="730,250 730,120 850,120" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="135,290 135,120 330,120" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="590,450 590,570" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="420,620 135,620 135,410" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<polyline points="760,620 1055,620 1055,410" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#block)"/>
+<rect x="256.97" y="297.5" width="126.06" height="49" fill="#fff"/>
+<text x="320" y="311.16" text-anchor="middle" font-size="12">Prohlíží, personalizuje</text>
+<text x="320" y="326.16" text-anchor="middle" font-size="12">a objednává</text>
+<text x="320" y="341.16" text-anchor="middle" font-size="12">[HTTPS]</text>
+<rect x="814.3" y="297.5" width="101.4" height="49" fill="#fff"/>
+<text x="865" y="311.16" text-anchor="middle" font-size="12">Spravuje nabídku</text>
+<text x="865" y="326.16" text-anchor="middle" font-size="12">a objednávky</text>
+<text x="865" y="341.16" text-anchor="middle" font-size="12">[HTTPS]</text>
+<text x="452" y="206.66" text-anchor="end" font-size="12">Zakládá platbu</text>
+<text x="452" y="221.66" text-anchor="end" font-size="12">[REST, JSON, HTTPS]</text>
+<text x="553" y="206.66" text-anchor="start" font-size="12">Oznamuje výsledek platby</text>
+<text x="553" y="221.66" text-anchor="start" font-size="12">[Webhook, JSON, HMAC]</text>
+<text x="738" y="201.66" text-anchor="start" font-size="12">Žádá o návrhy adres</text>
+<text x="738" y="216.66" text-anchor="start" font-size="12">[REST, JSON, HTTPS]</text>
+<rect x="169.63" y="87" width="124.73" height="34" fill="#fff"/>
+<text x="232" y="100.66" text-anchor="middle" font-size="12">Platí na stránce brány</text>
+<text x="232" y="115.66" text-anchor="middle" font-size="12">[HTTPS]</text>
+<text x="598" y="506.66" text-anchor="start" font-size="12">Odesílá e-maily</text>
+<text x="598" y="521.66" text-anchor="start" font-size="12">[SMTP, TLS]</text>
+<rect x="190.62" y="581" width="172.76" height="34" fill="#fff"/>
+<text x="277" y="594.66" text-anchor="middle" font-size="12">Doručuje potvrzení objednávky</text>
+<text x="277" y="609.66" text-anchor="middle" font-size="12">[e-mail]</text>
+<rect x="798.93" y="581" width="216.14" height="34" fill="#fff"/>
+<text x="907" y="594.66" text-anchor="middle" font-size="12">Doručuje oznámení o nové objednávce</text>
+<text x="907" y="609.66" text-anchor="middle" font-size="12">[e-mail]</text>
+</g></svg>

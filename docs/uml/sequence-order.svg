@@ -18,7 +18,8 @@
 <polyline points="85,145 315,145" stroke="#334155" stroke-width="1.3" fill="none" marker-end="url(#call)"/>
 <text x="200" y="136.42" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Potvrdit objednávku</text>
 <polyline points="325,190 650,190" stroke="#334155" stroke-width="1.3" fill="none" marker-end="url(#call)"/>
-<text x="487.5" y="181.42" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">createOrder(customerName, deliveryAddress)</text>
+<text x="487.5" y="163.42" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">createOrder(customerName,</text>
+<text x="487.5" y="181.42" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">customerEmail, deliveryAddress)</text>
 <polyline points="660,240 704,240 704,264 667,264" stroke="#334155" stroke-width="1.3" fill="none" marker-end="url(#call)"/>
 <text x="712" y="252.42" text-anchor="start" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">getTotal()</text>
 <polyline points="660,325 909,325" stroke="#334155" stroke-width="1.3" fill="none" stroke-dasharray="6 4" marker-end="url(#open)"/>
@@ -32,7 +33,7 @@
 <polyline points="315,535 85,535" stroke="#334155" stroke-width="1.3" fill="none" stroke-dasharray="6 4" marker-end="url(#open)"/>
 <text x="200" y="526.42" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Potvrzení objednávky</text>
 <rect x="30" y="570" width="1100" height="63" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
-<text x="41" y="587.58" text-anchor="start" font-size="12">Podmínka: neprázdný košík, jméno a doručovací adresa.</text>
+<text x="41" y="587.58" text-anchor="start" font-size="12">Podmínka: neprázdný košík, jméno, e-mail a doručovací adresa.</text>
 <text x="41" y="604.58" text-anchor="start" font-size="12">Objednávka uloží kopie položek a cenu. Košík se vyprázdní.</text>
 <text x="41" y="621.58" text-anchor="start" font-size="12">Při neplatných údajích objednávka nevznikne.</text>
 </g></svg>

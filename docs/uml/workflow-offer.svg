@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="1026" viewBox="0 0 660 1026" role="img" aria-labelledby="title"><title id="title">Workflow 2 - Správa nabídky koblih</title><rect width="660" height="1026" fill="#fff"/><defs><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8" stroke="#334155" fill="none" stroke-width="1.4"/></marker><marker id="block" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4L0 8Z" fill="#334155"/></marker></defs><g font-family="Arial, sans-serif" fill="#172033">
+<rect x="30" y="62" width="300" height="866" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<rect x="30" y="62" width="300" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+<text x="180" y="81.85" text-anchor="middle" font-size="14" font-weight="bold">Administrátor (cukrárna)</text>
+<rect x="330" y="62" width="300" height="866" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<rect x="330" y="62" width="300" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.4"/>
+<text x="480" y="81.85" text-anchor="middle" font-size="14" font-weight="bold">E-shop (web + backend)</text>
+<text x="40" y="42.93" text-anchor="start" font-size="20" font-weight="bold">Workflow 2 – Správa nabídky koblih (UC11)</text>
+<ellipse cx="180" cy="118" rx="11" ry="11" fill="#172033" stroke="#172033" stroke-width="1.4"/>
+<rect x="70" y="159" width="220" height="62" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="180" y="179.5" text-anchor="middle" font-size="13">Přihlásit se</text>
+<text x="180" y="195.75" text-anchor="middle" font-size="13">(e-mail a heslo)</text>
+<text x="180" y="210.06" text-anchor="middle" font-size="11" fill="#64748b">FR10</text>
+<rect x="370" y="243" width="220" height="62" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="480" y="263.5" text-anchor="middle" font-size="13">Ověřit přihlášení</text>
+<text x="480" y="279.75" text-anchor="middle" font-size="13">a vydat přístupový token</text>
+<text x="480" y="294.06" text-anchor="middle" font-size="11" fill="#64748b">Autentizace · NFR08</text>
+<rect x="70" y="327" width="220" height="62" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="180" y="347.5" text-anchor="middle" font-size="13">Zvolit koblihu k úpravě</text>
+<text x="180" y="363.75" text-anchor="middle" font-size="13">(i skrytou) nebo přidat novou</text>
+<text x="180" y="378.06" text-anchor="middle" font-size="11" fill="#64748b">UC11 · FR10</text>
+<rect x="370" y="411" width="220" height="62" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="480" y="431.5" text-anchor="middle" font-size="13">Zobrazit údaje koblihy</text>
+<text x="480" y="447.75" text-anchor="middle" font-size="13">(název, popis, cena)</text>
+<text x="480" y="462.06" text-anchor="middle" font-size="11" fill="#64748b">UC11</text>
+<rect x="70" y="495" width="220" height="62" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="180" y="515.5" text-anchor="middle" font-size="13">Upravit údaje a uložit</text>
+<text x="180" y="531.75" text-anchor="middle" font-size="13">(nebo koblihu skrýt)</text>
+<text x="180" y="546.06" text-anchor="middle" font-size="11" fill="#64748b">UC11 · FR10</text>
+<polygon points="480,588 555,626 480,664 405,626" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="480" y="622.66" text-anchor="middle" font-size="12">Údaje</text>
+<text x="480" y="637.66" text-anchor="middle" font-size="12">platné?</text>
+<rect x="370" y="710" width="220" height="48" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="480" y="731.63" text-anchor="middle" font-size="13">Uložit změnu do databáze</text>
+<text x="480" y="745.94" text-anchor="middle" font-size="11" fill="#64748b">Katalog · FR10</text>
+<rect x="370" y="787" width="220" height="62" rx="12" ry="12" fill="#ffffff" stroke="#334155" stroke-width="1.4"/>
+<text x="480" y="807.5" text-anchor="middle" font-size="13">Zobrazit aktualizovanou</text>
+<text x="480" y="823.75" text-anchor="middle" font-size="13">nabídku</text>
+<text x="480" y="838.06" text-anchor="middle" font-size="11" fill="#64748b">UC01</text>
+<ellipse cx="480" cy="890" rx="13" ry="13" fill="#ffffff" stroke="#172033" stroke-width="1.6"/>
+<ellipse cx="480" cy="890" rx="7" ry="7" fill="#172033" stroke="#172033" stroke-width="1"/>
+<rect x="30" y="940" width="600" height="62" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="41" y="960.16" text-anchor="start" font-size="12">Přihlášení s chybnými údaji se odmítne (HTTP 401) a administrátor zůstane na přihlašovací stránce.</text>
+<text x="41" y="975.16" text-anchor="start" font-size="12">Změna je v nabídce vidět do 5 s po uložení (UR07, FR10).</text>
+<text x="41" y="990.16" text-anchor="start" font-size="12">Správa stavů objednávek (FR11) je ve workflow 1, v dráze Cukrárna.</text>
+<polyline points="180,129 180,159" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="290,190 480,190 480,243" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="370,274 180,274 180,327" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="290,358 480,358 480,411" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="370,442 180,442 180,495" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="290,526 480,526 480,588" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="405,626 180,626 180,557" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="480,664 480,710" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="480,758 480,787" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<polyline points="480,849 480,877" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#open)"/>
+<rect x="155.64" y="604.5" width="108.72" height="19" fill="#fff"/>
+<text x="210" y="618.16" text-anchor="middle" font-size="12">[ne] zobrazit chybu</text>
+<text x="492" y="688.16" text-anchor="start" font-size="12">[ano]</text>
+</g></svg>
